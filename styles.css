@@ -177,6 +177,10 @@ a:focus-visible {
   color: var(--color-blue);
 }
 
+.hero-text > p.hero-continued {
+  margin-top: 0.6rem;
+}
+
 .hero-links {
   display: flex;
   flex-wrap: wrap;
